@@ -6,6 +6,7 @@ import re
 import warnings
 from abc import abstractmethod
 from contextlib import AbstractContextManager, suppress
+from fractions import Fraction
 from functools import lru_cache
 from itertools import repeat
 from os import PathLike, environ
@@ -502,7 +503,7 @@ class CIFParser(AbstractStructureParser):
                     symmetry[2, j] = float(i.strip("z") + "1")
 
                 if i.strip("+-xyz") != "":
-                    translation[j] = eval(i)
+                    translation[j] = float(Fraction(i))
 
         symmetry[:] = np.transpose(symmetry)
 

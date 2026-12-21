@@ -5,7 +5,7 @@ This package allows for manipulation and modelling of atomic structures in cryst
 __author__ = "Laurent P. René de Cotret"
 __email__ = "laurent.decotret@outlook.com"
 __license__ = "GPLv3"
-__version__ = "1.7.0"
+__version__ = "1.7.1"
 
 from .atom import (
     Atom,
