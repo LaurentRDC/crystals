@@ -168,6 +168,7 @@ def test_from_pdb():
     assert "1fbb" in c.source
 
 
+@pytest.mark.xfail(reason="The Crystallography Open Database isn't always reliable")
 @pytest.mark.skipif(
     not connection_available(), reason="Internet connection is required."
 )
@@ -179,7 +180,7 @@ def test_from_cod():
 
     assert c == c2
 
-
+@pytest.mark.xfail(reason="The Crystallography Open Database isn't always reliable")
 @pytest.mark.skipif(
     not connection_available(), reason="Internet connection is required."
 )
