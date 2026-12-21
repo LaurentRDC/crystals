@@ -1,7 +1,7 @@
 #------------------------------------------------------------------------------
 #$Date: 2024-05-06 10:39:41 +0300 (Mon, 06 May 2024) $
 #$Revision: 291735 $
-#$URL: file:///home/coder/svn-repositories/cod/cif/9/00/84/9008490.cif $
+#$URL: svn://www.crystallography.net/cod/cif/9/00/84/9008490.cif $
 #------------------------------------------------------------------------------
 #
 # This file is available in the Crystallography Open Database (COD),

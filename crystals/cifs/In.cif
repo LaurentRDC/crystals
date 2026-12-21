@@ -1,7 +1,7 @@
 #------------------------------------------------------------------------------
 #$Date: 2017-10-13 08:28:26 +0300 (Fri, 13 Oct 2017) $
 #$Revision: 201972 $
-#$URL: file:///home/coder/svn-repositories/cod/cif/2/10/04/2100456.cif $
+#$URL: svn://www.crystallography.net/cod/cif/2/10/04/2100456.cif $
 #------------------------------------------------------------------------------
 #
 # This file is available in the Crystallography Open Database (COD),
