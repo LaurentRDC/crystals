@@ -8,6 +8,7 @@ Release 1.7.1
 -------------
 
 * Addressed a security vulnerability whereby a malicious actor could construct a malicious CIF file that could lead to remote-code execution. Thanks to Dilanka Kaushal Hewage for reporting this vulnerability.
+* Support for PyCIFRW 5
 
 Release 1.7.0
 -------------
