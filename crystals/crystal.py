@@ -532,7 +532,7 @@ class Crystal(AtomicStructure, Lattice):
         )
 
         err_msg = get_error_message()
-        if err_msg != "no error":
+        if err_msg and (err_msg != "no error"):
             raise RuntimeError(
                 f"[SPGLIB] Symmetry-determination has returned the following error: {err_msg}"
             )
